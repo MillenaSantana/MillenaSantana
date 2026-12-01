@@ -145,6 +145,21 @@ Meu objetivo é evoluir constantemente, construir projetos reais e transformar c
 
 <td width="50%" valign="top">
 
+<h3>📊 Dashboard Mercado Santana</h3>
+
+Dashboard interativo desenvolvido para análise de **vendas, estoque e indicadores de desempenho (KPIs)**, auxiliando na tomada de decisões.
+
+**Tecnologias:**  
+`Power BI` `SQL` `MySQL` `DAX`
+
+<a href="https://github.com/MillenaSantana/Dashboard_mercado_santana">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-9D4EDD?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
 <h3>🛒 Mercadinho System</h3>
 
 Sistema acadêmico pensado para auxiliar no controle de **vendas e estoque** de um pequeno mercado.
@@ -153,10 +168,14 @@ Sistema acadêmico pensado para auxiliar no controle de **vendas e estoque** de 
 `SQL` `HTML`
 
 <a href="https://github.com/MillenaSantana/Sistema-de-Estoque-e-Vendas-do-Mercado-Santana">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT-9D4EDD?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-4361EE?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
+
+</tr>
+
+<tr>
 
 <td width="50%" valign="top">
 
@@ -169,6 +188,25 @@ Projeto acadêmico envolvendo **Inteligência Artificial**, desenvolvido com foc
 
 <a href="https://github.com/MillenaSantana/Health-AI-VITA.git">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-4361EE?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🎄 ONG Sorriso de Natal</h3>
+
+Site institucional responsivo desenvolvido em equipe, com foco na **divulgação de iniciativas sociais, interatividade e experiência do usuário**.
+
+**Tecnologias:**  
+`HTML` `CSS` `JavaScript`
+
+<a href="https://github.com/MillenaSantana/Projeto_ONG_Sorriso_de_Natal">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-FF4FA3?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://sorrisodenatal.netlify.app">
+<img src="https://img.shields.io/badge/LIVE_DEMO-00AD9F?style=for-the-badge&logo=netlify&logoColor=white"/>
 </a>
 
 </td>
