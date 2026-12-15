@@ -115,27 +115,6 @@ Meu objetivo é evoluir constantemente, construir projetos reais e transformar c
 
 ---
 
-# `✦ TOOLS.exe`
-
-<div align="center">
-
-| Ferramenta | Utilização |
-|---|---|
-|  **HTML** | Estruturação de páginas web |
-|  **CSS** | Estilização e design |
-|  **JavaScript** | Interatividade e funcionalidades |
-|  **Git & GitHub** | Versionamento e colaboração |
-|  **VS Code** | Ambiente de desenvolvimento |
-|  **Figma** | Design de interfaces e prototipagem |
-|  **Excel** | Organização e análise de dados |
-|  **Python** | Programação e desenvolvimento |
-|  **SQL** | Bancos de dados e consultas |
-|  **Canva** | Conteúdos visuais e apresentações |
-
-</div>
-
----
-
 # `✦ PROJECTS`
 
 <div align="center">
